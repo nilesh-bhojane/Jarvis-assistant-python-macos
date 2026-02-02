@@ -1,0 +1,6 @@
+speechrecognition
+pyttsx3
+reportlab
+pyaudio
+openai
+python-dotenv
